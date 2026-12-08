@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>
+        OLLIE 4 OFFICE
+    </title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        #campaign-title{
+            display: flex;
+            & img {
+                width: 5em;
+            }
+        }
+        
+        h1 {
+            font-family: 'Comic Sans MS', cursive
+        }
+        #testimonials{
+            display:  flex;
+            flex-direction: column;
+            flex-wrap: nowrap;
+            gap: 1em; 
+        }
+        .testimonial-card {
+            display: flex;
+            flex-wrap: nowrap;
+            padding: 1em;
+            gap: 2em; 
+            max-width: 40ch;
+            align-items: center;
+            background-color: aqua;
+            font-family: 'Papyrus', cursive
+        }
+        .testimonial-photo {
+            width: 6em;
+        }
+        .testimonial-name {
+            font-weight: bold;
+        }
+    </style>
+    <script type="application/json" id="testimonial-data">
+        [ { "name": "Lucifer",  "photo": "assets/usa-flag-american.gif",
+        "testimonial": "As a fellow chewer of plastic, Ollie Jurcsek is the only politician I trust in matters of taste."
+     },
+     { "name": "Rose",  "photo": "assets/usa-flag-american.gif",
+        "testimonial": "I tolerate Ollie at best."
+     },
+     { "name": "Lefty",  "photo": "assets/usa-flag-american.gif",
+        "testimonial": "Woof."
+     } ]
+    </script>
+</head>
+
+<body>
+    <div id="campaign-title">
+        <img src="assets/usa-flag-american.gif" alt="waving american flag">
+        <h1>OLLIE 4 OFFICE</h1>
+        <img src="assets/usa-flag-american.gif" alt="waving american flag">
+    </div>
+    <div id="main-copy">
+        <p>
+            Ollie Jurcsek is a cat you can trust. Who else
+        </p>
+        <ul>
+            <li>secured treat tax rebates for middle class families</li>
+            <li>secured our backyard border by hissing at a stray cat</li>
+            <li>can catch small items in his paws or mouth</li>
+        </ul>
+        <p>Ollie's opponent, Waymond Cheng, is accused of excessive grooming and making a mess of the litterbox this morning. We can't tolerate another term of Weak bowel Waymond!</p>
+    </div>
+    <div id="testimonials"></div>
+
+<script>
+        const testimonialContainer = document.getElementById("testimonials");
+        const cards = JSON.parse(document.getElementById("testimonial-data").textContent)
+        testimonialContainer.append(...cards.map(
+            card => {
+                const cardElement = document.createElement("div");
+                cardElement.className = "testimonial-card";
+                
+                const photo = document.createElement("img");
+                photo.src = card.photo;
+                photo.alt = card.name;
+                photo.className = "testimonial-photo";
+
+                const textContainer = document.createElement("div");
+                textContainer.className = "testimonial-text";
+                textContainer.textContent = card.testimonial;
+                
+                const nameContainer = document.createElement("div")
+                nameContainer.className = "testimonial-name";
+                nameContainer.textContent = ` - ${card.name}`;
+                
+                textContainer.append(nameContainer);
+                
+                cardElement.append(photo, textContainer);
+
+                return cardElement;
+            }
+        ));
+        
+</script>
+</body>
+</html>

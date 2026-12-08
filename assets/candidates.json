@@ -1,0 +1,46 @@
+{
+    "ollie": {
+        "name": "Ollie Jurcsek",
+        "headline": "OLLIE 4 OFFICE",
+        "photo": "assets/usa-flag-american.gif",
+        "intro": "Ollie Jurcsek is a cat you can trust. Who else",
+        "accomplishments": [
+            "secured treat tax rebates for middle class families",
+            "secured our backyard border by hissing at a stray cat",
+            "can catch small items in his paws or mouth"
+        ],
+        "attack": "Ollie's opponent, Waymond Cheng, is accused of excessive grooming and making a mess of the litterbox this morning. We can't tolerate another term of Weak bowel Waymond!",
+        "testimonials": [
+            {
+                "name": "Lucifer",
+                "photo": "assets/usa-flag-american.gif",
+                "testimonial": "As a fellow chewer of plastic, Ollie Jurcsek is the only politician I trust in matters of taste."
+            },
+            {
+                "name": "Rose",
+                "photo": "assets/usa-flag-american.gif",
+                "testimonial": "I tolerate Ollie at best."
+            },
+            {
+                "name": "Lefty",
+                "photo": "assets/usa-flag-american.gif",
+                "testimonial": "Woof."
+            }
+        ]
+    },
+    "waymond": {
+        "name": "Waymond Cheng",
+        "headline": "",
+        "photo": "assets/usa-flag-american.gif",
+        "intro": "",
+        "accomplishments": [],
+        "attack": "",
+        "testimonials": [
+            {
+                "name": "",
+                "photo": "assets/usa-flag-american.gif",
+                "testimonial": ""
+            }
+        ]
+    }
+}

@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Lucifer",
+        "photo": "assets/usa-flag-american.gif",
+        "testimonial": "As a fellow chewer of plastic, Ollie Jurcsek is the only politician I trust in matters of taste."
+    },
+    {
+        "name": "Rose",
+        "photo": "assets/usa-flag-american.gif",
+        "testimonial": "I tolerate Ollie at best."
+    },
+    {
+        "name": "Lefty",
+        "photo": "assets/usa-flag-american.gif",
+        "testimonial": "Woof."
+    }
+]
