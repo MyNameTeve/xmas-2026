@@ -40,6 +40,16 @@
         .testimonial-name {
             font-weight: bold;
         }
+        #photo-banner {
+            display: flex;
+            gap: 0.5em;
+            & img {
+                flex: 1;
+                min-width: 0;
+                aspect-ratio: 1;
+                object-fit: cover;
+            }
+        }
     </style>
     <script type="application/json" id="testimonial-data">
         [ { "name": "Lucifer",  "photo": "assets/lucifer.jpg",
@@ -59,6 +69,11 @@
         <img src="assets/usa-flag-american.gif" alt="waving american flag">
         <h1>OLLIE 4 OFFICE</h1>
         <img src="assets/usa-flag-american.gif" alt="waving american flag">
+    </div>
+    <div id="photo-banner">
+        <img src="assets/ollie-throne.jpg" alt="Ollie on his throne">
+        <img src="assets/ollie-works.jpg" alt="Ollie hard at work">
+        <img src="assets/ollie-shady.jpg" alt="Ollie looking shady">
     </div>
     <div id="main-copy">
         <p>
